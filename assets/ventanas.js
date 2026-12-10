@@ -103,11 +103,13 @@ function show(){
  S.forEach((_,i)=>document.getElementById('vent-b'+i).setAttribute('aria-pressed',String(i===step)));
  document.getElementById('vent-play').textContent=playing?L.pausa:L.seguir;
 }
-function tick(){clearTimeout(timer);if(!playing||!visible)return;timer=setTimeout(()=>{const o=S[step];if(o.sub&&sub<o.sub.length-1)sub++;else{step=(step+1)%S.length;sub=0}show();tick()},S[step].sub?4200:7000)}
+function tick(){clearTimeout(timer);if(!playing||!visible)return;timer=setTimeout(()=>{advance();show();tick()},S[step].sub?4200:7000)}
 /* Solo anunciar cambios al lector de pantalla cuando los provoca la persona, no en la reproducción automática. */
 function user(){if(cap)cap.setAttribute('aria-live','polite')}
-ctr.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;user();if(b.id==='vent-play'){playing=!playing}else{step=+b.dataset.i;sub=0}show();tick()});
-box.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step=(step+1)%S.length;sub=0}else if(e.key==='ArrowLeft'){step=(step+S.length-1)%S.length;sub=0}else return;user();show();tick()});
+ctr.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;user();visible=true;if(b.id==='vent-play'){playing=!playing;if(playing)advance()}else{step=+b.dataset.i;sub=0}show();tick()});
+/* Al pulsar Seguir se avanza en el acto, sin esperar el intervalo. */
+function advance(){const o=S[step];if(o.sub&&sub<o.sub.length-1)sub++;else{step=(step+1)%S.length;sub=0}}
+box.addEventListener('keydown',e=>{visible=true;if(e.key==='ArrowRight'){step=(step+1)%S.length;sub=0}else if(e.key==='ArrowLeft'){step=(step+S.length-1)%S.length;sub=0}else return;user();show();tick()});
 /* Avanza sola solo mientras está a la vista. */
 if('IntersectionObserver' in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;tick()},{threshold:.3}).observe(s)}else{visible=true}
 show();tick();
