@@ -10,7 +10,7 @@ const S=EN?[
   sub:[
    {l:'Pain asymbolia: the “for” goes dark; the place and the witness remain.',q:'it hurts, but I don’t care',p:'La cosa, manuscript, p. 7'},
    {l:'Out-of-body experience: the “from” moves elsewhere.',q:'What is displaced there is the “from”, with the “for” and the “before” in place',p:'La cosa, manuscript, p. 60'},
-   {l:'Sleepwalking: the “before” flickers; the body keeps orienting and reacting.',q:'as if no one had been there',p:'La cosa, manuscript, p. 59'}]},
+   {l:'Sleepwalking: the “before” flickers; the body keeps orienting and reacting.',q:'the before is intermittent across episodes and sometimes within them',p:'Three relations in the for-me-ness of experience, §3.8'}]},
  {b:'Transparent window',t:'The transparent window',x:'The frame thins until it is almost invisible, yet it does not break: it no longer stands in the way, and there is still someone looking.',q:'A transparent window is still a window, with its frame and its courtyard',p:'La cosa, manuscript, p. 117'},
  {b:'Knowing itself',t:'Knowing itself',x:'Each time the window looks, the field changes: what it knows already includes that knowing. This is the condition of retroprogression.',q:'all knowing happens within what it knows and transforms it in knowing it',p:'La cosa, manuscript, p. 32'}
 ]:[
@@ -21,7 +21,7 @@ const S=EN?[
   sub:[
    {l:'Asimbolia del dolor: se apaga el «para»; quedan el lugar y el testigo.',q:'me duele, pero no me importa',p:'La cosa, manuscrito, pág. 7'},
    {l:'Experiencia extracorporal: el «desde» se desplaza.',q:'Lo que ahí se desplaza es el «desde», con el «para» y el «ante» en su sitio',p:'La cosa, manuscrito, pág. 60'},
-   {l:'Sonambulismo: el «ante» se vuelve intermitente; el cuerpo sigue orientándose y reaccionando.',q:'como si no hubiera habido nadie',p:'La cosa, manuscrito, pág. 59'}]},
+   {l:'Sonambulismo: el «ante» se vuelve intermitente; el cuerpo sigue orientándose y reaccionando.',q:'el «ante» es intermitente entre episodios y a veces dentro de ellos',p:'Three relations in the for-me-ness of experience, §3.8'}]},
  {b:'Ventana transparente',t:'La ventana transparente',x:'El marco se adelgaza hasta casi no verse, pero no se rompe: deja de interponerse y sigue habiendo alguien que mira.',q:'Una ventana transparente sigue siendo una ventana con su marco y su patio',p:'La cosa, manuscrito, pág. 117'},
  {b:'Conocerse',t:'Conocerse',x:'Cada vez que la ventana mira, el campo cambia: lo que conoce ya incluye ese conocer. Es la condición de retroprogresión.',q:'todo conocer ocurre dentro de lo que conoce y lo transforma al conocerlo',p:'La cosa, manuscrito, pág. 32'}
 ];
