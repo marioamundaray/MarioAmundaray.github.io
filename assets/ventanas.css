@@ -22,19 +22,19 @@
 .vent blockquote cite{display:block;font:normal 13px system-ui,-apple-system,sans-serif;color:var(--v-mute);margin-top:8px}
 #vent-esc .ventanas,#vent-esc .rel,#vent-esc .lab-v{opacity:0;transition:opacity 1s}
 #vent-esc:not(.st1) .ventanas,#vent-esc:not(.st1) .lab-v{opacity:1}
-#vent-esc.st3 .rel,#vent-esc.st4 .rel,#vent-esc.st5 .rel,#vent-esc.st6 .rel{opacity:1}
+#vent-esc.st3 .rel,#vent-esc.st4 .rel,#vent-esc.st5 .rel,#vent-esc.st6 .rel,#vent-esc.st7 .rel{opacity:1}
 #vent-esc .para,#vent-esc .ante,#vent-esc .desde,#vent-esc .l-para,#vent-esc .l-ante,#vent-esc .l-desde{transition:opacity .8s,transform 1.2s ease}
-#vent-esc.st4.sub1 .para,#vent-esc.st4.sub1 .l-para{opacity:.08}
-#vent-esc.st4.sub2 .desde{transform:rotate(180deg)}
-#vent-esc.st4.sub3 .ante{animation:vent-parpadeo 2.4s steps(1,end) infinite}
+#vent-esc.st5.sub1 .para,#vent-esc.st5.sub1 .l-para{opacity:.08}
+#vent-esc.st5.sub2 .desde{transform:rotate(180deg)}
+#vent-esc.st5.sub3 .ante{animation:vent-parpadeo 2.4s steps(1,end) infinite}
 @keyframes vent-parpadeo{0%{opacity:1}35%{opacity:.08}55%{opacity:.7}75%{opacity:.08}}
-#vent-esc.st4.sub3 .para{opacity:.5}
+#vent-esc.st5.sub3 .para{opacity:.5}
 #vent-esc .marco,#vent-esc .base,#vent-esc .dentro{transition:stroke-width 1.2s,opacity 1.2s}
-#vent-esc.st5 .marco{stroke-width:1.2px;opacity:.35}
-#vent-esc.st5 .base{opacity:.25}
+#vent-esc.st6 .marco{stroke-width:1.2px;opacity:.35}
+#vent-esc.st6 .base{opacity:.25}
 #vent-esc .ola{opacity:0}
-#vent-esc.st6 .ola{animation:vent-ola 3.6s ease-out infinite}
-#vent-esc.st6 .ola.b{animation-delay:1.8s}
+#vent-esc.st7 .ola{animation:vent-ola 3.6s ease-out infinite}
+#vent-esc.st7 .ola.b{animation-delay:1.8s}
 @keyframes vent-ola{0%{transform:scale(1);opacity:.75}100%{transform:scale(var(--k));opacity:0}}
 .vent .drift{animation:vent-drift 45s linear infinite}
 @keyframes vent-drift{to{transform:translateX(var(--dx))}}
@@ -42,5 +42,14 @@
 @keyframes vent-pulso{to{transform:scale(1.16)}}
 .vent .giro{animation:vent-giro 30s linear infinite}
 @keyframes vent-giro{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){#vent-esc.st4.sub3 .ante{animation:none;opacity:.35}.vent .drift,.vent .pulso,.vent .giro,#vent-esc.st6 .ola{animation:none}#vent-esc.st6 .ola{opacity:.5}}
+@media(prefers-reduced-motion:reduce){#vent-esc.st5.sub3 .ante{animation:none;opacity:.35}.vent .drift,.vent .pulso,.vent .giro,#vent-esc.st7 .ola{animation:none}#vent-esc.st7 .ola{opacity:.5}}
 @media(max-width:700px){.vent-cap{grid-template-columns:minmax(0,1fr)}.vent-ctr .vent-play{margin-left:0}}
+/* Paso «Una por una»: las tres relaciones despiezadas */
+#vent-esc .desp{opacity:0;pointer-events:none;transition:opacity 1s}
+#vent-esc.st4 .desp{opacity:1}
+#vent-esc.st4 .ventanas,#vent-esc.st4 .lab-v,#vent-esc.st4 .rel{opacity:.18}
+#vent-esc .dc{transition:opacity .8s}
+#vent-esc.st4 .dc{opacity:.3}
+#vent-esc.st4.sub1 .dc1,#vent-esc.st4.sub2 .dc2,#vent-esc.st4.sub3 .dc3{opacity:1}
+#vent-esc .desp text.big{font:500 26px Georgia,serif}
+#vent-esc .desp text.sm{font:14px system-ui,-apple-system,sans-serif;fill:var(--v-mute)}
