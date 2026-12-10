@@ -1,0 +1,45 @@
+/* Animación «La conciencia y sus ventanas». Paleta adaptada a la del sitio. */
+.vent{--v-bg:#fafbf8;--v-ink:#172a36;--v-mute:#526570;--v-a1:#f2b544;--v-a2:#7cc4e8;--v-a3:#f08a7a;--v-para:#d9533d;--v-ante:#246a72;--v-glass:#ffffff;--v-luz:#efe7d6;--v-line:#dce4e3;margin:26px 0 4px}
+.vent *{min-width:0}
+.vent-title{font:500 24px/1.2 Georgia,serif;margin:0 0 4px}
+.vent-lead{margin:0;color:var(--v-mute);font-size:15px}
+.vent-fig{position:relative;height:clamp(320px,56vh,540px);margin-top:14px;border-radius:10px;overflow:hidden;background:var(--v-bg);border:1px solid var(--v-line)}
+.vent-fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.vent svg text{font:14px system-ui,-apple-system,sans-serif;fill:var(--v-ink);paint-order:stroke;stroke:var(--v-bg);stroke-width:4px;stroke-linejoin:round}
+.vent-ctr{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.vent-ctr button{font:600 14px system-ui,-apple-system,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--v-line);background:#fff;color:var(--v-ink);cursor:pointer}
+.vent-ctr button:hover{border-color:var(--v-mute)}
+.vent-ctr button:focus-visible{outline:3px solid #c08c38;outline-offset:2px}
+.vent-ctr button[aria-pressed=true]{background:var(--v-ink);color:#fff;border-color:var(--v-ink)}
+.vent-ctr .vent-play{margin-left:auto}
+.vent-cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,40px);margin-top:18px}
+.vent-cap h4{font:500 21px/1.2 Georgia,serif;margin:0 0 8px}
+.vent-cap p{font-size:16px}
+.vent-cap ul{margin:6px 0 0;padding:0;list-style:none}
+.vent-cap li{padding:5px 0 5px 14px;border-left:3px solid var(--v-line);color:var(--v-mute);font-size:15px}
+.vent-cap li.on{border-color:var(--v-para);color:var(--v-ink)}
+.vent blockquote{margin:0;font:italic 500 19px/1.4 Georgia,serif;border-left:3px solid var(--v-ante);padding:2px 0 2px 16px}
+.vent blockquote cite{display:block;font:normal 13px system-ui,-apple-system,sans-serif;color:var(--v-mute);margin-top:8px}
+#vent-esc .ventanas,#vent-esc .rel,#vent-esc .lab-v{opacity:0;transition:opacity 1s}
+#vent-esc:not(.st1) .ventanas,#vent-esc:not(.st1) .lab-v{opacity:1}
+#vent-esc.st3 .rel,#vent-esc.st4 .rel,#vent-esc.st5 .rel,#vent-esc.st6 .rel{opacity:1}
+#vent-esc .para,#vent-esc .ante,#vent-esc .desde,#vent-esc .l-para,#vent-esc .l-ante,#vent-esc .l-desde{transition:opacity .8s,transform 1.2s ease}
+#vent-esc.st4.sub1 .para,#vent-esc.st4.sub1 .l-para{opacity:.08}
+#vent-esc.st4.sub2 .desde{transform:rotate(180deg)}
+#vent-esc.st4.sub3 .ante,#vent-esc.st4.sub3 .l-ante{opacity:.08}
+#vent-esc.st4.sub3 .para{opacity:.5}
+#vent-esc .marco,#vent-esc .base,#vent-esc .dentro{transition:stroke-width 1.2s,opacity 1.2s}
+#vent-esc.st5 .marco{stroke-width:1.2px;opacity:.35}
+#vent-esc.st5 .base{opacity:.25}
+#vent-esc .ola{opacity:0}
+#vent-esc.st6 .ola{animation:vent-ola 3.6s ease-out infinite}
+#vent-esc.st6 .ola.b{animation-delay:1.8s}
+@keyframes vent-ola{0%{transform:scale(1);opacity:.75}100%{transform:scale(var(--k));opacity:0}}
+.vent .drift{animation:vent-drift 45s linear infinite}
+@keyframes vent-drift{to{transform:translateX(var(--dx))}}
+.vent .pulso{animation:vent-pulso 2.6s ease-in-out infinite alternate}
+@keyframes vent-pulso{to{transform:scale(1.16)}}
+.vent .giro{animation:vent-giro 30s linear infinite}
+@keyframes vent-giro{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.vent .drift,.vent .pulso,.vent .giro,#vent-esc.st6 .ola{animation:none}#vent-esc.st6 .ola{opacity:.5}}
+@media(max-width:700px){.vent-cap{grid-template-columns:minmax(0,1fr)}.vent-ctr .vent-play{margin-left:0}}
